@@ -74,8 +74,9 @@ export function SecurityScreen({
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 md:py-12">
       <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-800 pb-6">
         <div className="max-w-2xl">
-          <h1 className="text-2xl font-bold tracking-tight text-slate-50 sm:text-3xl">
-            Security Architecture and Threat Model
+          <p className="technical-kicker">Verification interface / live state</p>
+          <h1 className="editorial-display mt-4 text-[clamp(3.8rem,8vw,7.5rem)] text-slate-50">
+            Security / Threat model
           </h1>
           <p className="mt-2 text-sm text-slate-400 leading-relaxed">
             Live session verification, cryptographic primitives, RAM-only retention policy, and

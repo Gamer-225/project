@@ -21,7 +21,7 @@ export function Navbar({activeScreen, onNavigate}: NavbarProps) {
         <button
           type="button"
           onClick={() => onNavigate('landing')}
-          className="group flex items-center gap-2 text-left font-display text-base font-bold uppercase tracking-[0.18em] text-slate-50 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-sm"
+          className="group flex items-center gap-2 text-left font-display text-xl font-bold uppercase tracking-[0.12em] text-slate-50 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-none"
         >
           <span className="inline-block h-2.5 w-2.5 border border-indigo-400 transition-transform duration-160 group-hover:rotate-45" aria-hidden="true" />
           <span>STEALTH</span>

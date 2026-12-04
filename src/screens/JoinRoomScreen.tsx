@@ -126,10 +126,13 @@ export function JoinRoomScreen({initialInvite, onJoinRoom}: JoinRoomScreenProps)
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 md:py-12">
       <div className="mx-auto max-w-xl">
-        <div className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6 sm:p-8">
-          <div className="flex items-center gap-2.5">
-            <KeyRound className="h-5 w-5 text-indigo-400" aria-hidden="true" />
-            <h1 className="text-2xl font-bold tracking-tight text-slate-50">Join Existing Room</h1>
+        <div className="editorial-panel p-6 sm:p-8">
+          <p className="technical-kicker">Secure session / invitation</p>
+          <div className="mt-3 flex items-start gap-3">
+            <KeyRound className="mt-1 h-5 w-5 shrink-0 text-indigo-400" aria-hidden="true" />
+            <h1 className="editorial-display text-[clamp(3.2rem,12vw,5.5rem)] text-slate-50">
+              Join room
+            </h1>
           </div>
           <p className="mt-2 text-sm text-slate-400 leading-relaxed">
             Paste a STEALTH invitation link to automatically populate the room code and token, then

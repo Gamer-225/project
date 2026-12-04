@@ -295,7 +295,7 @@ export function ChatScreen({
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6 md:py-6">
-      <div className="grid min-h-[calc(100dvh-132px)] md:min-h-[calc(100dvh-112px)] overflow-hidden rounded-xl border border-slate-800 bg-[#111827] lg:grid-cols-[290px_1fr]">
+      <div className="grid min-h-[calc(100dvh-132px)] md:min-h-[calc(100dvh-112px)] overflow-hidden border border-slate-800 bg-[#111827] lg:grid-cols-[290px_1fr]">
         <aside className="hidden border-r border-slate-800 bg-[#0D1320] p-5 lg:block">
           {sidebarContent}
         </aside>
