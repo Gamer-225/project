@@ -7,6 +7,15 @@ import {ALLOWED_EXPIRATION_SECONDS, type RamRoomStore} from './roomStore.ts';
 export function createExpressApp(config: ServerConfig, roomStore: RamRoomStore): Express {
   const app = express();
 
+  
+  app.get("/api/health", (_req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    res.status(200).json({
+      status: "ok"
+    });
+  });
+
+
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
