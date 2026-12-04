@@ -8,7 +8,7 @@ export function createExpressApp(config: ServerConfig, roomStore: RamRoomStore):
   const app = express();
 
   
-  app.get("/api/health", (_req, res) => {
+  app.get("/api/heal", (_req, res) => {
     res.setHeader("Cache-Control", "no-store");
     res.status(200).json({
       status: "ok"
