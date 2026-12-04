@@ -1,0 +1,6 @@
+{
+  "name": "STEALTH",
+  "description": "STEALTH is a privacy-first, end-to-end encrypted messaging web application with zero permanent message retention and ephemeral chat rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
