@@ -15,15 +15,16 @@ const NAV_ITEMS: ReadonlyArray<{id: AppScreen; label: string}> = [
 
 export function Navbar({activeScreen, onNavigate}: NavbarProps) {
   return (
-    <header className="sticky top-0 z-30 h-12 md:h-16 border-b border-slate-800/80 bg-[#090D16]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-30 h-12 md:h-16 border-b border-slate-800/80 bg-[#090D16]/95">
       <div className="mx-auto flex h-full max-w-6xl items-center justify-between gap-8 px-4 sm:px-6">
         {/* Zone 1: Single-element brand wordmark */}
         <button
           type="button"
           onClick={() => onNavigate('landing')}
-          className="text-left font-display text-lg font-bold tracking-tight text-slate-50 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-sm"
+          className="group flex items-center gap-2 text-left font-display text-base font-bold uppercase tracking-[0.18em] text-slate-50 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-sm"
         >
-          STEALTH
+          <span className="inline-block h-2.5 w-2.5 border border-indigo-400 transition-transform duration-160 group-hover:rotate-45" aria-hidden="true" />
+          <span>STEALTH</span>
         </button>
 
         {/* Zone 2: Clean single-line text navigation links */}

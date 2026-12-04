@@ -87,7 +87,7 @@ export function SecurityScreen({
 
       {/* Active Session & Key Verification */}
       <section className="mt-8 grid gap-6 md:grid-cols-2">
-        <article className="rounded-xl border border-slate-800 bg-[#111827] p-6">
+        <article className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6">
           <div className="flex items-center gap-2.5">
             <KeyRound className="h-5 w-5 text-indigo-400" aria-hidden="true" />
             <h2 className="text-base font-semibold text-slate-100">
@@ -127,7 +127,7 @@ export function SecurityScreen({
           )}
         </article>
 
-        <article className="rounded-xl border border-slate-800 bg-[#111827] p-6">
+        <article className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6">
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-2.5">
               <ServerOff className="h-5 w-5 text-indigo-400" aria-hidden="true" />

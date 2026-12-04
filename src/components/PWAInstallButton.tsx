@@ -48,9 +48,9 @@ export function PWAInstallButton({variant = 'secondary'}: PWAInstallButtonProps)
             role="dialog"
             aria-modal="true"
             aria-labelledby="ios-install-title"
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
           >
-            <div className="w-full max-w-sm rounded-xl border border-slate-800 bg-[#111827] p-6">
+            <div className="stealth-modal w-full max-w-sm rounded-md border border-slate-800 bg-[#111827] p-6">
               <h3 id="ios-install-title" className="text-lg font-semibold text-slate-100">
                 Install STEALTH on iPhone or iPad
               </h3>

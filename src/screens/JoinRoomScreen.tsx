@@ -126,7 +126,7 @@ export function JoinRoomScreen({initialInvite, onJoinRoom}: JoinRoomScreenProps)
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 md:py-12">
       <div className="mx-auto max-w-xl">
-        <div className="rounded-xl border border-slate-800 bg-[#111827] p-6 sm:p-8">
+        <div className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6 sm:p-8">
           <div className="flex items-center gap-2.5">
             <KeyRound className="h-5 w-5 text-indigo-400" aria-hidden="true" />
             <h1 className="text-2xl font-bold tracking-tight text-slate-50">Join Existing Room</h1>

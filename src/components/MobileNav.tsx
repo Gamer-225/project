@@ -22,7 +22,7 @@ export function MobileNav({activeScreen, onNavigate}: MobileNavProps) {
   return (
     <nav
       aria-label="Mobile navigation"
-      className="fixed bottom-0 left-0 right-0 z-40 border-t border-slate-800/80 bg-[#090D16]/95 backdrop-blur-md pb-safe md:hidden"
+      className="fixed bottom-0 left-0 right-0 z-40 border-t border-slate-800/80 bg-[#090D16]/98 pb-safe md:hidden"
     >
       <div className="grid h-[52px] grid-cols-5 items-center">
         {MOBILE_TABS.map(({id, label, Icon}) => {

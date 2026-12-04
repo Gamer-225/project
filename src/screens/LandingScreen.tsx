@@ -83,7 +83,7 @@ export function LandingScreen({onNavigate, health, onRefreshHealth}: LandingScre
           </div>
         </div>
 
-        <aside className="rounded-xl border border-slate-800 bg-[#111827] p-6">
+        <aside className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6">
           <div className="flex items-center justify-between gap-4 border-b border-slate-800 pb-4">
             <div className="flex items-center gap-2.5">
               <ShieldCheck className="h-5 w-5 text-indigo-400" aria-hidden="true" />

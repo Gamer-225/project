@@ -47,7 +47,7 @@ export default function App() {
     <div className="min-h-dvh bg-[#090D16] text-slate-100 pb-16 md:pb-0">
       <Navbar activeScreen={activeScreen} onNavigate={setActiveScreen} />
 
-      <main>
+      <main className="stealth-page">
         {activeScreen === 'landing' && (
           <LandingScreen
             onNavigate={setActiveScreen}

@@ -101,7 +101,7 @@ export function CreateRoomScreen({onOpenRoom}: CreateRoomScreenProps) {
       </div>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
-        <section className="rounded-xl border border-slate-800 bg-[#111827] p-6 space-y-6">
+        <section className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6 space-y-6">
           <div>
             <label htmlFor="host-alias" className="block text-sm font-medium text-slate-200">
               Ephemeral Display Alias (in-memory only)
@@ -219,7 +219,7 @@ export function CreateRoomScreen({onOpenRoom}: CreateRoomScreenProps) {
           </div>
         </section>
 
-        <aside className="rounded-xl border border-slate-800 bg-[#111827] p-6">
+        <aside className="stealth-card rounded-xl border border-slate-800 bg-[#111827] p-6">
           <div className="flex items-center justify-between gap-2 border-b border-slate-800 pb-4">
             <div className="flex items-center gap-2">
               <QrCode className="h-4 w-4 text-indigo-400" aria-hidden="true" />

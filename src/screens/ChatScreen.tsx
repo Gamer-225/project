@@ -370,7 +370,7 @@ export function ChatScreen({
                 return (
                   <div
                     key={message.id}
-                    className={`max-w-[85%] rounded-xl border px-4 py-3 sm:max-w-md ${
+                    className={`stealth-message max-w-[85%] rounded-lg border px-4 py-3 sm:max-w-md ${
                       message.isOwn
                         ? 'ml-auto border-indigo-500/30 bg-indigo-600/15'
                         : 'mr-auto border-slate-700 bg-[#0D1320]'
@@ -485,9 +485,9 @@ export function ChatScreen({
           role="dialog"
           aria-modal="true"
           aria-label="Room session details"
-          className="fixed inset-0 z-50 flex items-end bg-black/70 backdrop-blur-sm lg:hidden"
+          className="fixed inset-0 z-50 flex items-end bg-black/75 lg:hidden"
         >
-          <div className="max-h-[85dvh] w-full overflow-y-auto rounded-t-2xl border-t border-slate-800 bg-[#111827] p-6">
+          <div className="stealth-modal max-h-[85dvh] w-full overflow-y-auto rounded-t-md border-t border-slate-800 bg-[#111827] p-6">
             <div className="mb-4 flex items-center justify-between">
               <span className="text-sm font-semibold text-slate-100">Session Details</span>
               <button
@@ -510,9 +510,9 @@ export function ChatScreen({
           role="dialog"
           aria-modal="true"
           aria-labelledby="verify-peer-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
         >
-          <div className="w-full max-w-md rounded-xl border border-slate-800 bg-[#111827] p-6">
+          <div className="stealth-modal w-full max-w-md rounded-md border border-slate-800 bg-[#111827] p-6">
             <div className="flex items-center justify-between gap-4 border-b border-slate-800 pb-4">
               <h3 id="verify-peer-title" className="text-base font-semibold text-slate-100">
                 Verify Safety Number · {inspectPeer.alias}
